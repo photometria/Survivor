@@ -8,6 +8,11 @@ public class EnemyChase : MonoBehaviour
 
     private PlayerHealth playerHealth;
 
+    public void SetTarget(Transform newTarget)
+    {
+        target = newTarget;
+    }
+
     private void Start()
     {
         if (target != null)
